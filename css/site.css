@@ -77,7 +77,7 @@ p{margin:0}
 .hero .spec span+span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--g);margin-right:14px;vertical-align:middle}
 .hero .lede{margin-top:10px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero .photo-col{order:-1}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
 
 /* pinned white photo frame */
 .photo-col{display:flex;flex-direction:column;align-items:center}
@@ -312,3 +312,6 @@ td .pill{display:inline-block;background:var(--lg);border:1.5px solid var(--bk);
 .row-links a{display:flex;justify-content:space-between;gap:12px;background:var(--wh);border:var(--bd);border-radius:12px;padding:13px 16px;text-decoration:none;font-weight:600;box-shadow:3px 3px 0 var(--bk);transition:transform .15s}
 .row-links a:hover{transform:translate(-2px,-2px);background:var(--tan)}
 .impact-list li a{color:var(--dg);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* mobile: text first, smaller photo */
+@media(max-width:860px){.hero .photo-col{margin-top:8px}.hero .pinned{width:min(68%,240px);padding:10px 10px 40px}.hero .pinned figcaption{font-size:20px;bottom:10px}}
