@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuel case study</title>
+<meta name="claude:search" content="A case study page template for a personal portfolio website. Each brand's page shows context, the problem, what was done, results as big numbers, visuals, and a link to the next case study, in a soft neo-brutalist style with dark green, light green, tan and off-white.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav">
+ <div class="bar">
+  <a class="logo" href="index.html">Onam Emmanuel<i>.</i></a>
+  <nav class="links" aria-label="Main">
+   <a href="index.html#work" aria-current="page">Work</a><a href="results.html">Results</a><a href="index.html#process">Process</a><a href="index.html#testimonials">Testimonials</a>
+  </nav>
+  <a class="btn dark" href="https://calendly.com/onam-emmanuel-n2004/30min">Book a call</a>
+ </div>
+</header>
+
+<main id="cs">
+<section class="case-hero page-head band">
+ <div class="grid-bg"></div>
+ <div class="wrap">
+  <div>
+   <div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="index.html#work">Work</a><span>/</span><span id="crumb">Case study</span></div>
+   <span class="kicker" id="kick"></span>
+   <h1 id="title">Case study</h1>
+  </div>
+  <dl class="panel facts" id="facts"></dl>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <div class="sec" id="s-ov"><h2>Brand overview</h2><div class="body"><p id="overview"></p></div></div>
+  <div class="sec" id="s-obj"><h2>My objective</h2><div class="body"><p id="objective" class="big-p"></p></div></div>
+  <div class="sec" id="s-prob"><h2>The problem</h2><div class="body"><div class="prob" id="problems"></div></div></div>
+  <div class="sec"><h2>Key contributions</h2><div class="body"><ul class="checks" id="did"></ul></div></div>
+  <div class="sec"><h2>Results &amp; impact</h2><div class="body"><div class="res-grid" id="results" style="margin-top:0"></div><ul class="impact-list" id="impact"></ul></div></div>
+  <div class="sec" id="s-sk"><h2>Skills</h2><div class="body"><div class="pills" id="skills"></div></div></div>
+  <div class="sec" id="s-samp"><h2 id="sampTitle">Work samples</h2><div class="body"><div class="row-links" id="samples"></div></div></div>
+  <div class="sec" id="s-proof"><h2>Proof of work</h2><div class="body"><p class="lede" style="margin-top:0" id="proofNote">Feedback and results, straight from the source.</p><div class="proof" id="proof"></div></div></div>
+  <div class="full" id="s-full"><a class="btn dark" id="fullLink" href="#"><span id="ctaLbl">View Full Case Study</span> <span class="arr"><svg viewBox="0 0 12 12" fill="none" stroke-width="2"><path d="M3 9l6-6M4 3h5v5"/></svg></span></a></div>
+  <a class="next" id="next" href="#"><span><small>Next case study</small><b id="nextName"></b></span><span class="btn dark">Open folder</span></a>
+ </div>
+</section>
+
+<section class="closing band">
+ <div class="grid-bg"></div>
+ <div class="wrap">
+  <h2>Want results like these?</h2>
+  <p>Let’s have a 30-minute call about your brand.</p>
+  <a class="btn" href="https://calendly.com/onam-emmanuel-n2004/30min">Book a call</a>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Nuel (Onam Emmanuel)</span><span><a href="index.html">Home</a> · <a href="results.html">Results</a></span></div></footer>
+
+<script src="js/cases.js"></script>
+<script src="js/site.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const show=()=>{
+ const slug=location.hash.slice(1)||'pukecast';
+ const i=Math.max(0,CASES.findIndex(c=>c.slug===slug));const c=CASES[i];const n=CASES[(i+1)%CASES.length];
+ document.title=`${c.name} case study`;
+ $('crumb').textContent=c.name;
+ $('kick').textContent=`${c.name} · ${c.type}`;
+ $('title').textContent=c.name;
+ $('facts').innerHTML=[['Role',c.role],['Timeline',c.time||'To add'],['Industry',c.industry]].map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
+ const vis=(id,on)=>{$(id).hidden=!on};
+ $('overview').textContent=c.overview||c.context||'';
+ vis('s-obj',!!c.objective);$('objective').textContent=c.objective||'';
+ vis('s-prob',!!(c.problems&&!c.objective));$('problems').innerHTML=(c.problems||[]).map(([h,p])=>`<div><b>${esc(h)}</b><p>${esc(p)}</p></div>`).join('');
+ $('did').innerHTML=c.did.map(t=>`<li>${esc(t)}</li>`).join('');
+ $('results').innerHTML=c.results.map(([b,p],k)=>`<div class="stat${k?'':' feature'}"><b>${esc(b)}</b><p>${esc(p)}</p></div>`).join('');
+ const imp=[].concat(c.impact||[]);$('impact').innerHTML=imp.map(t=>Array.isArray(t)?`<li>${esc(t[0])} <a href="${esc(t[1])}">${esc(t[2])} ↗</a></li>`:`<li>${esc(t)}</li>`).join('');
+ $('sampTitle').textContent=c.sampTitle||'Work samples';$('impact').hidden=!imp.length;
+ vis('s-samp',!!c.samples);$('samples').innerHTML=(c.samples||[]).map(([t,u])=>`<a href="${esc(u)}">${esc(t)} ↗</a>`).join('');
+ vis('s-sk',!!c.skills);$('skills').innerHTML=(c.skills||[]).map(t=>`<span>${esc(t)}</span>`).join('');
+ vis('s-proof',!!c.proof);$('proof').innerHTML=(c.proof||[]).map(([src,cap,k],i)=>`<figure class="shotf ${esc(k)}" style="--r:${[-1.5,1.2,-.8,1.6,-1][i%5]}deg"><span class="tp"></span><img src="${esc(src)}" alt="${esc(cap)}" loading="lazy"><figcaption>${esc(cap)}</figcaption></figure>`).join('');
+ vis('s-full',!!c.full);if(c.full){$('fullLink').href=c.full;$('ctaLbl').textContent=c.cta||'View Full Case Study';}
+ $('next').href=`#${n.slug}`;$('nextName').textContent=`${n.name} · ${n.type}`;
+ scrollTo(0,0);
+};
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>

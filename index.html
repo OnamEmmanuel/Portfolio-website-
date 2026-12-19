@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuel portfolio</title>
+<meta name="claude:search" content="A personal portfolio website home page for a content marketer and founder-led growth strategist. Visitors see a pinned photo, a moving strip of services, big result numbers, case studies shown as clickable file folders, a process, testimonials and a call to book a call. Soft neo-brutalist style in dark green, light green, tan and off-white with thick black borders, hard shadows, glass touches and a faded grid.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav">
+ <div class="bar">
+  <a class="logo" href="index.html">Onam Emmanuel<i>.</i></a>
+  <nav class="links" aria-label="Main">
+   <a href="#work">Work</a><a href="results.html">Results</a><a href="#process">Process</a><a href="#testimonials">Testimonials</a>
+  </nav>
+  <a class="btn dark" href="https://calendly.com/onam-emmanuel-n2004/30min">Book a call</a>
+ </div>
+</header>
+
+<main>
+<!-- 1. Hero -->
+<section class="hero band">
+ <div class="grid-bg hero-grid"></div>
+ <div class="wrap">
+  <div>
+   <h1>Hello, I’m Onam Emmanuel.</h1>
+   <p class="role"><span class="tag">Brand Strategist | Content Marketer | Ghostwriter</span></p>
+   <p class="lede">I believe content, when paired with the right strategy, can drive meaningful business growth. That’s why I help founders and brands build tailored content strategies and systems to reach the right audiences, build trust, generate leads, and acquire more customers and users.</p>
+   <div class="ctas">
+    <a class="btn dark" href="#work">View my work <span class="arr"><svg viewBox="0 0 12 12" fill="none" stroke-width="2"><path d="M3 9l6-6M4 3h5v5"/></svg></span></a>
+    <a class="btn" href="https://drive.google.com/file/d/1kc20_pvWTNaIXjhclGoAxMhXZfXGTyHH/view">View my resume</a>
+   </div>
+  </div>
+  <div class="photo-col">
+   <figure class="pinned">
+    <svg class="pin" viewBox="0 0 34 34" aria-hidden="true"><ellipse cx="19" cy="30" rx="8" ry="2.5" fill="#06140E" opacity=".25"/><path d="M17 18v12" stroke="#06140E" stroke-width="2.5" stroke-linecap="round"/><circle cx="17" cy="12" r="10" fill="#1D3630" stroke="#06140E" stroke-width="2"/><circle cx="13.5" cy="8.5" r="3" fill="#BECAC4"/></svg>
+    <img src="assets/nuel.jpg" alt="Portrait of Nuel" width="720" height="900">
+    <figcaption>that’s me :)</figcaption>
+   </figure>
+   <div class="connect">
+    <small>Connect with me</small>
+    <a href="mailto:onam.emmanuel.n2004@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="#06140E" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+    <a href="https://www.linkedin.com/in/onam-emmanuel-301301236/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="#06140E"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.84-2.06 3.8-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></svg></a>
+    <a href="https://x.com/t_h_ewordsmith" aria-label="X"><svg viewBox="0 0 24 24" fill="#06140E"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zM16.7 19.2h1.7L7.4 4.7H5.6z"/></svg></a>
+    <a href="https://www.instagram.com/nuelthecontentchef" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#06140E" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#06140E"/></svg></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 2. Services strip -->
+<div class="marquee" aria-label="Services">
+ <div class="row" id="m1"></div>
+ <div class="row rev" id="m2" aria-hidden="true"></div>
+</div>
+
+<!-- 3. Results highlights -->
+<section class="band" id="results">
+ <div class="grid-bg"></div>
+ <div class="wrap">
+  <span class="kicker">Results</span>
+  <h2>Highlights &amp; achievements</h2>
+  <div class="res-grid" id="stats"></div>
+  <div class="more-link"><a class="btn" href="results.html">See breakdowns <span class="arr"><svg viewBox="0 0 12 12" fill="none" stroke-width="2"><path d="M3 9l6-6M4 3h5v5"/></svg></span></a></div>
+ </div>
+</section>
+
+<!-- 4. Work folders -->
+<section class="work band" id="work">
+ <div class="grid-bg"></div>
+ <div class="deco" aria-hidden="true">
+  <span class="glow gl1"></span><span class="glow gl2"></span>
+  <span class="wmark">case files</span>
+  <span class="note n-work">click a folder<br>to peek inside ↓</span>
+  <svg class="clip" viewBox="0 0 40 90"><path d="M28 20v46a10 10 0 0 1-20 0V16a7 7 0 0 1 14 0v46a3.5 3.5 0 0 1-7 0V22" fill="none" stroke="#06140E" stroke-width="3" stroke-linecap="round"/></svg>
+  <svg class="spark s1" viewBox="0 0 24 24"><path d="M12 1l2.4 8.6L23 12l-8.6 2.4L12 23l-2.4-8.6L1 12l8.6-2.4z" fill="#1D3630"/></svg>
+  <svg class="spark s2" viewBox="0 0 24 24"><path d="M12 1l2.4 8.6L23 12l-8.6 2.4L12 23l-2.4-8.6L1 12l8.6-2.4z" fill="#6E807A"/></svg>
+  <span class="tape t1"></span>
+  <span class="plus p1">+</span><span class="plus p2">+</span><span class="plus p3">+</span>
+ </div>
+ <div class="wrap">
+  <span class="kicker">View my work</span>
+  <h2>My work across several brands</h2>
+  <p class="ind-h">Industries I’ve worked in</p>
+  <div class="inds" id="inds" aria-label="Industries I’ve worked in"></div>
+  <div class="folders" id="folders"></div>
+ </div>
+</section>
+
+<!-- 5. Process -->
+<section class="band" id="process">
+ <div class="grid-bg"></div>
+ <div class="deco" aria-hidden="true">
+  <span class="glow gl3"></span><span class="glow gl4"></span>
+  <span class="wmark wm2">process</span>
+  <span class="note n-proc">five steps,<br>one goal: results</span>
+  <svg class="spark s3" viewBox="0 0 24 24"><path d="M12 1l2.4 8.6L23 12l-8.6 2.4L12 23l-2.4-8.6L1 12l8.6-2.4z" fill="#BECAC4" stroke="#06140E" stroke-width="1.2"/></svg>
+  <svg class="squig" viewBox="0 0 170 44"><path d="M6 30c16-22 28-22 38 0s26 22 38 0 26-22 38 0 24 18 42-8" fill="none" stroke="#6E807A" stroke-width="3" stroke-linecap="round"/></svg>
+  <span class="plus p4">+</span><span class="plus p5">+</span>
+ </div>
+ <div class="wrap">
+  <h2>My Process</h2>
+  <p class="lede">From understanding your business to building strategies that drive your desired results.</p>
+  <div class="steps-wrap"><svg class="path" aria-hidden="true" viewBox="0 0 1000 40" preserveAspectRatio="none"><path d="M0 30 C125 0 125 0 250 20 S375 40 500 20 S625 0 750 20 S875 40 1000 10" fill="none" stroke="#1D3630" stroke-width="2.5" stroke-dasharray="8 9" vector-effect="non-scaling-stroke"/></svg><div class="steps" id="steps"></div></div>
+ </div>
+</section>
+
+<!-- 6. Testimonials -->
+<section class="band" id="testimonials" style="background:var(--wh);border-top:var(--bd)">
+ <div class="wrap">
+  <h2 class="h-long">Testimonials &amp; feedback from brands, founders &amp; teams I’ve worked with</h2>
+  <div class="quotes" id="quotes"></div>
+ </div>
+</section>
+
+<!-- 7. Closing CTA -->
+<section class="closing band" id="book">
+ <div class="grid-bg"></div>
+ <div class="glass g1"><span class="gpin"></span>Founder-led marketing</div>
+ <div class="glass g2"><span class="gpin"></span>Ghostwriting</div>
+ <div class="glass g3"><span class="gpin"></span>Content strategy</div>
+ <div class="glass g4"><span class="gpin"></span>Lead generation</div>
+ <div class="wrap">
+  <span class="chip"><img src="assets/nuel.jpg" alt="">Nuel</span>
+  <h2>Let’s Talk About Your Business.</h2>
+  <p class="q">Struggling to build a recognizable brand, reach the right audience, create content that drives results or turn your online presence into a consistent source of leads and customers?</p>
+  <p class="flow-h">Let’s get on a call to</p>
+  <ol class="flow">
+   <li>understand your business</li>
+   <li>break down your goals</li>
+   <li>decode the challenges holding you back</li>
+   <li>build the right strategy that generates the results you want</li>
+  </ol>
+  <a class="btn" href="https://calendly.com/onam-emmanuel-n2004/30min">Let’s Have a Conversation <span class="arr"><svg viewBox="0 0 12 12" fill="none" stroke-width="2"><path d="M3 9l6-6M4 3h5v5"/></svg></span></a>
+  <p class="open">I’m open to opportunities in brand strategy, content marketing, founder/team led marketing, personal brand growth, and sales for B2B brands.</p>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Nuel (Onam Emmanuel)</span><span><a href="mailto:onam.emmanuel.n2004@gmail.com">onam.emmanuel.n2004@gmail.com</a></span><span><a href="https://www.linkedin.com/in/onam-emmanuel-301301236/">LinkedIn</a> · <a href="https://x.com/t_h_ewordsmith">X</a> · <a href="https://www.instagram.com/nuelthecontentchef">Instagram</a> · <a href="https://medium.com/@onam.emmanuel.n2004/">Medium</a></span></div></footer>
+
+<script src="js/cases.js"></script>
+<script src="js/site.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const services=['Founder-led marketing','Content strategy & marketing','Ghostwriting & personal brand building','Outreach & lead generation','Design & content creation'];
+const row=list=>{const s=list.map(t=>`<span>${esc(t)}</span>`).join('');return s+s;};
+$('m1').innerHTML=row(services);
+$('m2').innerHTML=row([...services].reverse());
+
+const stats=[
+ ['5M','Scaled a founder’s monthly organic impressions to 5M, 70K+ followers and 3x engagement rate in three months','Pukecast',1],
+ ['500+','Waitlist sign-ups across two cohorts','MgsWeb3'],
+ ['500+','Researched, built and managed a lead list of 500+ creators and founders for a brand','Pukecast'],
+ ['30%','Increase in lead generation','Pukecast'],
+ ['100+','Brands and people served through design','Freelance design'],
+ ['4+','B2B customers through organic marketing','StableFlow']
+];
+$('stats').innerHTML=stats.map(([b,p,s,f])=>`<div class="stat${f?' feature':''}"><b>${esc(b)}</b><p>${esc(p)}</p><small>${esc(s)}</small></div>`).join('');
+
+const I={
+ AI:'<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 10h4v4h-4z"/>',
+ SaaS:'<path d="M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.4 1.5A3.3 3.3 0 0 0 7 18z"/>',
+ Web3:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>',
+ Crypto:'<circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 0 1 0 4h-4zm0 4h4.5a2 2 0 0 1 0 4H9.5zM9.5 8v8M11 6.5V8M11 16v1.5"/>',
+ Fintech:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 14h4"/>',
+ Edtech:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>',
+ Ecommerce:'<path d="M3 4h2l2.4 11h10.2L20 8H6.2"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>'
+};
+$('inds').innerHTML=Object.entries(I).map(([k,p])=>`<span class="ind"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg></i>${esc(k)}</span>`).join('');
+
+$('folders').innerHTML=CASES.map(c=>`
+ <a class="folder" href="case.html#${esc(c.slug)}">
+  <span class="back"><span class="tab">${esc(c.type)}</span></span>
+  <span class="paper"></span>
+  <span class="logo-card">${c.logo?`<img src="${esc(c.logo)}" alt="${esc(c.name)} logo">`:`<span class="wm">${esc(c.name)}</span><span class="wm-note">logo</span>`}</span>
+  <span class="front"><span class="lbl">${esc(c.industry)}</span><span class="name">${esc(c.name)}</span><span class="open">Open case study ↗</span></span>
+ </a>`).join('');
+
+const steps=[
+ ['Discovery & Research','Understand & auditing before executing.','I take time to understand your business, goals, target audience, competitors, brand positioning and existing marketing efforts to identify challenges and growth opportunities.'],
+ ['Strategy & Planning','I build with intention.','Using insights from my research, I develop tailored strategies, refine your brand messaging, establish content pillars and build systems aligned with your business objectives.'],
+ ['Content & Creative Execution','Bring the strategy to life.','I combine storytelling, copywriting, design and creative thinking to produce content that resonates with your audience, communicates your brand’s value and inspires action.'],
+ ['Distribution & Growth','Get in front of the right people.','I leverage strategic content distribution, audience engagement, relationship building and targeted outreach to increase brand visibility, build trust and generate business opportunities.'],
+ ['Analysis & Optimization','Measure, learn and improve.','I track performance, analyze audience feedback, identify what works and continuously refine strategies to improve marketing performance and achieve better business outcomes.']
+];
+$('steps').innerHTML=steps.map(([h,t,p],i)=>`<div class="step"><span class="n">0${i+1}</span><h3>${esc(h)}</h3><b class="sub">${esc(t)}</b><p>${esc(p)}</p></div>`).join('');
+
+const quotes=[
+ ['His content strategy reports and analytics were always detailed, insightful and clear, something I wanted to translate to my whole team.','Red','COO & CMO, Pukecast'],
+ ['Nuel is one guy I can say knows his craft. As someone who has mentored him, I can say he delivers and is a great addition to any team.','Victor Smart','Founder, Desmartminds'],
+ ['Nuel does an amazing job when he sets his mind to it, and one thing I really like about working with him is his strategic thinking side.','Anthonia','Smarketers Hub'],
+ ['Nuel does his work at a professional level. I’ve seen a lot of ghostwriters who just write content, but having Nuel onboard showed me that content itself can drive actual brand results beyond views and engagement when executed strategically.','Kryptonian','Ghostwriting expert'],
+ ['Nuel is your guy when it comes to proper research- and strategy-backed content.','Tee','Social media & brand strategist'],
+ ['Nuel understood my voice better than I thought, and the pieces he wrote were exactly how I wanted my content to look. Amazing guy.','Lett','Founder & Narrative Architect, Hookspa']
+];
+$('quotes').innerHTML=quotes.map(([q,n,r])=>`<figure class="quote"><p>“${esc(q)}”</p><figcaption class="who"><span class="av">${esc(n[0])}</span><span><b>${esc(n)}</b><small>${esc(r)}</small></span></figcaption></figure>`).join('');
+}
+</script>
+</body>
+</html>

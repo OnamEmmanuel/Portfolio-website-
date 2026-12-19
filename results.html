@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuel results</title>
+<meta name="claude:search" content="The results page of a personal portfolio website. It lists marketing and growth achievements by project, creative and design achievements, and capabilities, in soft neo-brutalist cards and tables in dark green, light green, tan and off-white.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav">
+ <div class="bar">
+  <a class="logo" href="index.html">Onam Emmanuel<i>.</i></a>
+  <nav class="links" aria-label="Main">
+   <a href="index.html#work">Work</a><a href="results.html" aria-current="page">Results</a><a href="index.html#process">Process</a><a href="index.html#testimonials">Testimonials</a>
+  </nav>
+  <a class="btn dark" href="https://calendly.com/onam-emmanuel-n2004/30min">Book a call</a>
+ </div>
+</header>
+
+<main>
+<section class="page-head band">
+ <div class="grid-bg"></div>
+ <div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a><span>/</span><span>Results</span></div>
+  <h1>Results <span class="tag">breakdown</span></h1>
+  <p class="lede">The numbers behind the work, project by project. Open a case study for the full story of how each one happened.</p>
+  <div class="res-grid" id="stats"></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap" style="display:grid;gap:28px">
+  <div class="panel">
+   <span class="kicker">Marketing and business growth</span>
+   <div class="scroll"><table><thead><tr><th>Achievement</th><th>Project</th></tr></thead><tbody id="growth"></tbody></table></div>
+  </div>
+  <div class="cols2">
+   <div class="panel">
+    <span class="kicker">Creative and design</span>
+    <ul class="checks" id="design"></ul>
+   </div>
+   <div class="panel" style="background:var(--lg)">
+    <span class="kicker" style="color:var(--dg)">Also in my toolkit</span>
+    <ul class="checks" id="caps"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="closing band" id="book">
+ <div class="grid-bg"></div>
+ <div class="wrap">
+  <h2>Want numbers like these?</h2>
+  <p>Let’s talk about where your brand is now and where you want it to be.</p>
+  <a class="btn" href="https://calendly.com/onam-emmanuel-n2004/30min">Book a call</a>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Nuel (Onam Emmanuel)</span><span><a href="index.html">Home</a> · <a href="index.html#work">Work</a></span></div></footer>
+
+<script src="js/site.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const stats=[['8.1x','Organic growth in monthly impressions in 3 months','Pukecast',1],['70K+','Followers on a founder’s X account','Pukecast'],['3x','Follower growth, 200 to 600+','MgsWeb3']];
+$('stats').innerHTML=stats.map(([b,p,s,f])=>`<div class="stat${f?' feature':''}"><b>${esc(b)}</b><p>${esc(p)}</p><small>${esc(s)}</small></div>`).join('');
+const growth=[
+ ['Scaled monthly organic impressions from 616K to 5M in three months','Pukecast'],
+ ['Increased monthly replies from 3.6K to 23K','Pukecast'],
+ ['Helped scale a founder’s X account to over 70K followers','Pukecast'],
+ ['Researched, built and managed a lead list of over 500 creators and founders','Pukecast'],
+ ['Researched and reached out to over 500 founders','Pukecast'],
+ ['Helped secure brand deals, clients and strategic partnerships','Pukecast'],
+ ['Generated over 500 waitlist registrations across two training cohorts','MgsWeb3'],
+ ['Grew a social media audience from 200 to over 600 followers','MgsWeb3'],
+ ['Improved community engagement and cohort retention','MgsWeb3'],
+ ['Contributed to acquiring four business customers through organic marketing','StableFlow']
+];
+$('growth').innerHTML=growth.map(([a,p])=>`<tr><td>${esc(a)}</td><td><span class="pill">${esc(p)}</span></td></tr>`).join('');
+const design=['100+ brands and individuals served through graphic design and branding','50+ clients served through photography and photo editing','4+ years of graphic design experience','2+ years of content marketing and brand strategy','Led and managed a team of designers','Created AI-generated images and videos for brands'];
+$('design').innerHTML=design.map(t=>`<li>${esc(t)}</li>`).join('');
+const caps=['Founder-led marketing strategies','Organic customer acquisition funnels','End-to-end newsletter campaigns','SEO articles and website content','Multi-platform distribution systems','Brand identities and visual systems','AI-assisted content workflows','Campaign leadership and creative teams','Executive LinkedIn profiles and positioning'];
+$('caps').innerHTML=caps.map(t=>`<li>${esc(t)}</li>`).join('');
+}
+</script>
+</body>
+</html>
