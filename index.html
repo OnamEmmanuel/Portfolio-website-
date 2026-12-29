@@ -117,6 +117,20 @@
  </div>
 </section>
 
+<!-- 6b. Tools -->
+<section class="band" id="tools">
+ <div class="grid-bg"></div>
+ <div class="wrap">
+  <h2>My Tools &amp; Tech Stack</h2>
+  <p class="lede">A collection of tools I leverage across research, content strategy, AI-assisted workflows, creative production, content management, lead generation and performance optimization.</p>
+  <ul class="tools" id="toolGrid"></ul>
+  <details class="stack">
+   <summary>See my full stack by category <span class="arr"><svg viewBox="0 0 12 12" fill="none" stroke-width="2"><path d="M3 4.5l3 3 3-3"/></svg></span></summary>
+   <dl id="stackList"></dl>
+  </details>
+ </div>
+</section>
+
 <!-- 7. Closing CTA -->
 <section class="closing band" id="book">
  <div class="grid-bg"></div>
@@ -203,6 +217,15 @@ const quotes=[
 ];
 $('quotes').innerHTML=quotes.map(([q,n,r])=>`<figure class="quote"><p>“${esc(q)}”</p><figcaption class="who"><span class="av">${esc(n[0])}</span><span><b>${esc(n)}</b><small>${esc(r)}</small></span></figcaption></figure>`).join('');
 }
+</script>
+<script>
+(function(){
+ const T=[['chatgpt','ChatGPT'],['claude','Claude'],['perplexity','Perplexity'],['notion','Notion'],['canva','Canva'],['photoshop','Photoshop'],['capcut','CapCut'],['semrush','Semrush'],['hubspot','HubSpot'],['mailerlite','MailerLite'],['linkedin','LinkedIn'],['x','X'],['googledocs','Google Docs'],['googlesheets','Google Sheets'],['googledrive','Google Drive'],['excel','Microsoft Excel'],['gmail','Gmail'],['calendly','Calendly']];
+ document.getElementById('toolGrid').innerHTML=T.map(([k,n])=>`<li class="tool"><img src="assets/tools/${k}.svg" alt="" width="40" height="40" loading="lazy"><span>${n}</span></li>`).join('');
+ const S=[['AI & Content Ideation','ChatGPT, Claude, Perplexity'],['Market & Audience Research','Google Trends, Google Search, Perplexity, LinkedIn, X, Semrush'],['Content Writing & Documentation','Google Docs, Microsoft Word, Notion'],['Content Management & Planning','Notion, Google Sheets, Google Calendar'],['Graphic Design & Visual Content','Canva, Adobe Photoshop, ChatGPT Image Generation'],['Video Editing & Repurposing','CapCut'],['SEO & Keyword Research','Semrush, Google Trends'],['Social Media Management & Distribution','LinkedIn, X'],['Lead Generation & Prospect Research','LinkedIn, X, Google Sheets'],['CRM & Pipeline Management','HubSpot, Notion, Google Sheets'],['Email Marketing & Outreach','MailerLite, Gmail'],['Analytics & Performance Tracking','LinkedIn Analytics, X Analytics, Google Sheets, Microsoft Excel'],['Productivity & Collaboration','Google Workspace, Microsoft Office, Notion'],['Scheduling & Appointment Booking','Calendly, Google Calendar']];
+ const e=s=>s.replace(/&/g,'&amp;');
+ document.getElementById('stackList').innerHTML=S.map(([c,t])=>`<div><dt>${e(c)}</dt><dd>${t.split(', ').map(x=>`<span>${e(x)}</span>`).join('')}</dd></div>`).join('');
+})();
 </script>
 </body>
 </html>

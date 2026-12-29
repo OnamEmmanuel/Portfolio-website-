@@ -315,3 +315,24 @@ td .pill{display:inline-block;background:var(--lg);border:1.5px solid var(--bk);
 
 /* mobile: text first, smaller photo */
 @media(max-width:860px){.hero .photo-col{margin-top:8px}.hero .pinned{width:min(68%,240px);padding:10px 10px 40px}.hero .pinned figcaption{font-size:20px;bottom:10px}}
+
+/* tools & tech stack */
+#tools{border-top:var(--bd)}
+.tools{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.tool{background:var(--wh);border:var(--bd);border-radius:14px;box-shadow:3px 3px 0 var(--bk);padding:18px 10px 14px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;transition:transform .2s,box-shadow .2s}
+.tool img{width:40px;height:40px;object-fit:contain}
+.tool span{font-weight:700;font-size:14px;line-height:1.2}
+.tool:hover{transform:translate(-2px,-3px) rotate(-1.5deg);box-shadow:5px 6px 0 var(--bk)}
+.tool:nth-child(6n+2):hover{transform:translate(-2px,-3px) rotate(1.5deg)}
+.stack{margin-top:28px;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:var(--bd);border-radius:var(--r);box-shadow:var(--sh)}
+.stack summary{cursor:pointer;list-style:none;padding:16px 22px;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.stack summary::-webkit-details-marker{display:none}
+.stack summary .arr svg{width:14px;height:14px;stroke:var(--bk);transition:transform .2s}
+.stack[open] summary .arr svg{transform:rotate(180deg)}
+.stack dl{margin:0;padding:4px 22px 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px}
+.stack dl>div{border-top:1.5px dashed var(--g);padding-top:12px}
+.stack dt{font:500 13px var(--mono);color:var(--g);margin-bottom:8px}
+.stack dd{margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.stack dd span{font-size:13.5px;font-weight:600;background:var(--ow);border:1.5px solid var(--bk);border-radius:999px;padding:3px 10px}
+@media(max-width:980px){.tools{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:640px){.tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.tool{padding:14px 6px 12px}.tool img{width:32px;height:32px}.tool span{font-size:12.5px}.stack dl{grid-template-columns:1fr}}
